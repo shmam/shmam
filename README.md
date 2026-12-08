@@ -14,8 +14,8 @@
 _This should update roughly every hour with the most recently played track on Spotify unless the [workflow](https://github.com/shmam/shmam/actions/workflows/spotify-recently-played.yml) is broken._
 
 ```text
-Track: Out There
-Artist: Project Pat
-URL: https://open.spotify.com/track/3PU3neC9XmWz7ZjUn5rYIw
-Played At: 2026-12-06T01:01:59.543Z
+Track: B.M.F. (Blowin' Money Fast)
+Artist: Rick Ross
+URL: https://open.spotify.com/track/35QGdv6aFbIaLM0Ozr3rHt
+Played At: 2026-12-08T02:16:55.063Z
 ```
