@@ -14,8 +14,8 @@
 _This should update roughly every hour with the most recently played track on Spotify unless the [workflow](https://github.com/shmam/shmam/actions/workflows/spotify-recently-played.yml) is broken._
 
 ```text
-Track: Ghetto Symphony (feat. Gunplay & A$AP Ferg)
-Artist: A$AP Rocky
-URL: https://open.spotify.com/track/57pOLYHz6mt5aMkOXa2Gis
-Played At: 2026-12-08T04:25:51.706Z
+Track: Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]
+Artist: Justice
+URL: https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR
+Played At: 2026-12-09T02:15:27.040Z
 ```
